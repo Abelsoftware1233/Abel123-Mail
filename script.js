@@ -280,7 +280,7 @@ async function testConnection() {
 function getSmtpConfig() {
   return {
     host:      document.getElementById('smtpHost').value.trim(),
-    port:      parseInt(document.getElementById('smtpPort').value) || 587,
+    port:      parseInt(document.getElementById('smtpPort').value) || 5011,
     user:      document.getElementById('smtpUser').value.trim(),
     pass:      document.getElementById('smtpPass').value,
     fromName:  document.getElementById('fromName').value.trim(),
