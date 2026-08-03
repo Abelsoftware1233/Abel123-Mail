@@ -186,8 +186,8 @@ if __name__ == '__main__':
     print("""
 ╔══════════════════════════════════════════════╗
 ║   NEXUS MAILER — Python SMTP Backend         ║
-║   Running on http://localhost:5000           ║
+║   Running on http://localhost:5011           ║
 ║   Set frontend API mode to: PYTHON BACKEND  ║
 ╚══════════════════════════════════════════════╝
 """)
-    app.run(host='0.0.0.0', port=5000, debug=False, threaded=True)
+    app.run(host='0.0.0.0', port=5011, debug=False, threaded=True)
