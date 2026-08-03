@@ -8,7 +8,7 @@ Install:
 Run:
     python server.py
 
-The frontend will send requests to http://localhost:5000
+The frontend will send requests to http://localhost:5011
 """
 
 import smtplib
