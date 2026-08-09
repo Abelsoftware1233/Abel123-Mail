@@ -35,7 +35,7 @@ Server draait op: `http://localhost:5000`
 
 ### Stel de frontend in
 - Zet **API Mode** op `PYTHON BACKEND`
-- API Host: `http://localhost:5011`
+- API Host: `http://localhost:5080`
 - Klik **TEST CONNECTION** om te controleren
 
 ---
